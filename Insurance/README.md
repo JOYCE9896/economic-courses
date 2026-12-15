@@ -7,7 +7,7 @@
 1. **中央财经大学《保险学概论》** 打底，中文，把原则、合同、险种过一遍
 2. **耶鲁 Shiller 金融市场第 8 讲** 补“保险为什么存在”的经济学直觉
 3. **Harrington《Risk Management and Insurance》** 或 Rejda 的教材前几章，补风险管理框架和逆向选择、道德风险
-4. 想进行业再看精算或 CPCU / CII 资格路线
+4. 想进行业再看[精算](../Actuarial/)或 CPCU / CII 资格路线
 
 ## 中文课
 
